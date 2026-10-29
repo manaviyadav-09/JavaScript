@@ -166,3 +166,4 @@ let acc4 = new BankAccount(500);
 // console.log(acc1 instanceof BankAccount);
 // console.log(Number(1) instanceof Object);  // false
 // console.log(new Number(1) instanceof Object); // true
+

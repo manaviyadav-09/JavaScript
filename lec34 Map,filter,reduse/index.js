@@ -89,10 +89,6 @@ console.log(res);
 
 
 
-
-
-
-
 // Muteability
 
 let arr4 = [4, 5, 6, 62, 213, 13]
